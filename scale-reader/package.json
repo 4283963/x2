@@ -1,0 +1,16 @@
+{
+  "name": "scale-reader",
+  "version": "1.0.0",
+  "description": "串口电子秤数据采集模块",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "serialport": "^12.0.0",
+    "ws": "^8.16.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
